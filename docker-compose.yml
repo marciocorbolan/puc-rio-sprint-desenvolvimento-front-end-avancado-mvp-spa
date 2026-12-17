@@ -1,0 +1,31 @@
+services:
+  # Produção: build do React servido pelo Nginx em http://localhost:8080
+  spa-frontend:
+    build:
+      context: .
+      args:
+        VITE_MODO_DADOS: ${VITE_MODO_DADOS:-mock}
+        VITE_API_URL: ${VITE_API_URL:-http://localhost:8000}
+    container_name: puc-rio-sdfa-mvp-spa
+    ports:
+      - "8080:80"
+    restart: always
+
+  # Desenvolvimento: servidor do Vite com hot reload em http://localhost:5173
+  spa-dev:
+    image: node:22-bookworm-slim
+    profiles: ["dev"]
+    container_name: puc-rio-sdfa-mvp-spa-dev
+    working_dir: /app
+    command: sh -c "npm install --no-audit --no-fund && npm run dev"
+    environment:
+      VITE_MODO_DADOS: ${VITE_MODO_DADOS:-mock}
+      VITE_API_URL: ${VITE_API_URL:-http://localhost:8000}
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - spa-node-modules:/app/node_modules
+
+volumes:
+  spa-node-modules:
