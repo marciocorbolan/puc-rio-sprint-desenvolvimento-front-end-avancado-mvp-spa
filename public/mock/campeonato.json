@@ -1,0 +1,30 @@
+{
+  "campeonato_id": 10,
+  "nome": "Campeonato Brasileiro",
+  "nome_popular": "Brasileirão",
+  "slug": "campeonato-brasileiro",
+  "edicao_atual": {
+    "edicao_id": 2026,
+    "temporada": "2026",
+    "nome": "Campeonato Brasileiro 2026",
+    "nome_popular": "Brasileirão 2026",
+    "slug": "campeonato-brasileiro-2026"
+  },
+  "fase_atual": {
+    "fase_id": 1,
+    "nome": "Fase Única",
+    "slug": "fase-unica",
+    "tipo": "pontos-corridos",
+    "_link": "/v1/campeonatos/10/fases/1"
+  },
+  "rodada_atual": {
+    "nome": "12ª Rodada",
+    "slug": "rodada-12",
+    "rodada": 12,
+    "status": "agendada"
+  },
+  "status": "andamento",
+  "tipo": "Pontos Corridos",
+  "logo": "/mock/logo-campeonato.svg",
+  "regiao": "nacional"
+}

@@ -1,0 +1,248 @@
+{
+  "nome": "6ª Rodada",
+  "slug": "rodada-6",
+  "rodada": 6,
+  "status": "encerrada",
+  "partidas": [
+    {
+      "partida_id": 600,
+      "status": "finalizado",
+      "placar": "SAN 2x2 FLA",
+      "placar_mandante": 2,
+      "placar_visitante": 2,
+      "time_mandante": {
+        "time_id": 15,
+        "nome_popular": "Santos",
+        "sigla": "SAN",
+        "escudo": null
+      },
+      "time_visitante": {
+        "time_id": 1,
+        "nome_popular": "Flamengo",
+        "sigla": "FLA",
+        "escudo": null
+      },
+      "data_realizacao_iso": "2026-05-09T16:00:00-0300",
+      "estadio": {
+        "estadio_id": 15,
+        "nome_popular": "Nabi Abi Chedid"
+      }
+    },
+    {
+      "partida_id": 601,
+      "status": "finalizado",
+      "placar": "CAP 2x0 RBB",
+      "placar_mandante": 2,
+      "placar_visitante": 0,
+      "time_mandante": {
+        "time_id": 14,
+        "nome_popular": "Athletico-PR",
+        "sigla": "CAP",
+        "escudo": null
+      },
+      "time_visitante": {
+        "time_id": 16,
+        "nome_popular": "Bragantino",
+        "sigla": "RBB",
+        "escudo": null
+      },
+      "data_realizacao_iso": "2026-05-09T18:00:00-0300",
+      "estadio": {
+        "estadio_id": 14,
+        "nome_popular": "Vila Belmiro"
+      }
+    },
+    {
+      "partida_id": 602,
+      "status": "finalizado",
+      "placar": "FOR 0x2 VIT",
+      "placar_mandante": 0,
+      "placar_visitante": 2,
+      "time_mandante": {
+        "time_id": 13,
+        "nome_popular": "Fortaleza",
+        "sigla": "FOR",
+        "escudo": null
+      },
+      "time_visitante": {
+        "time_id": 17,
+        "nome_popular": "Vitória",
+        "sigla": "VIT",
+        "escudo": null
+      },
+      "data_realizacao_iso": "2026-05-09T20:00:00-0300",
+      "estadio": {
+        "estadio_id": 13,
+        "nome_popular": "Ligga Arena"
+      }
+    },
+    {
+      "partida_id": 603,
+      "status": "finalizado",
+      "placar": "BAH 3x0 JUV",
+      "placar_mandante": 3,
+      "placar_visitante": 0,
+      "time_mandante": {
+        "time_id": 12,
+        "nome_popular": "Bahia",
+        "sigla": "BAH",
+        "escudo": null
+      },
+      "time_visitante": {
+        "time_id": 18,
+        "nome_popular": "Juventude",
+        "sigla": "JUV",
+        "escudo": null
+      },
+      "data_realizacao_iso": "2026-05-09T21:00:00-0300",
+      "estadio": {
+        "estadio_id": 12,
+        "nome_popular": "Castelão"
+      }
+    },
+    {
+      "partida_id": 604,
+      "status": "finalizado",
+      "placar": "VAS 1x1 SPT",
+      "placar_mandante": 1,
+      "placar_visitante": 1,
+      "time_mandante": {
+        "time_id": 11,
+        "nome_popular": "Vasco",
+        "sigla": "VAS",
+        "escudo": null
+      },
+      "time_visitante": {
+        "time_id": 19,
+        "nome_popular": "Sport",
+        "sigla": "SPT",
+        "escudo": null
+      },
+      "data_realizacao_iso": "2026-05-10T16:00:00-0300",
+      "estadio": {
+        "estadio_id": 11,
+        "nome_popular": "Arena Fonte Nova"
+      }
+    },
+    {
+      "partida_id": 605,
+      "status": "finalizado",
+      "placar": "CRU 2x2 CEA",
+      "placar_mandante": 2,
+      "placar_visitante": 2,
+      "time_mandante": {
+        "time_id": 10,
+        "nome_popular": "Cruzeiro",
+        "sigla": "CRU",
+        "escudo": null
+      },
+      "time_visitante": {
+        "time_id": 20,
+        "nome_popular": "Ceará",
+        "sigla": "CEA",
+        "escudo": null
+      },
+      "data_realizacao_iso": "2026-05-10T18:00:00-0300",
+      "estadio": {
+        "estadio_id": 10,
+        "nome_popular": "São Januário"
+      }
+    },
+    {
+      "partida_id": 606,
+      "status": "finalizado",
+      "placar": "CAM 2x2 PAL",
+      "placar_mandante": 2,
+      "placar_visitante": 2,
+      "time_mandante": {
+        "time_id": 9,
+        "nome_popular": "Atlético-MG",
+        "sigla": "CAM",
+        "escudo": null
+      },
+      "time_visitante": {
+        "time_id": 2,
+        "nome_popular": "Palmeiras",
+        "sigla": "PAL",
+        "escudo": null
+      },
+      "data_realizacao_iso": "2026-05-10T20:00:00-0300",
+      "estadio": {
+        "estadio_id": 9,
+        "nome_popular": "Mineirão"
+      }
+    },
+    {
+      "partida_id": 607,
+      "status": "finalizado",
+      "placar": "INT 0x2 BOT",
+      "placar_mandante": 0,
+      "placar_visitante": 2,
+      "time_mandante": {
+        "time_id": 8,
+        "nome_popular": "Internacional",
+        "sigla": "INT",
+        "escudo": null
+      },
+      "time_visitante": {
+        "time_id": 3,
+        "nome_popular": "Botafogo",
+        "sigla": "BOT",
+        "escudo": null
+      },
+      "data_realizacao_iso": "2026-05-10T21:00:00-0300",
+      "estadio": {
+        "estadio_id": 8,
+        "nome_popular": "Arena MRV"
+      }
+    },
+    {
+      "partida_id": 608,
+      "status": "finalizado",
+      "placar": "GRE 1x1 SAO",
+      "placar_mandante": 1,
+      "placar_visitante": 1,
+      "time_mandante": {
+        "time_id": 7,
+        "nome_popular": "Grêmio",
+        "sigla": "GRE",
+        "escudo": null
+      },
+      "time_visitante": {
+        "time_id": 4,
+        "nome_popular": "São Paulo",
+        "sigla": "SAO",
+        "escudo": null
+      },
+      "data_realizacao_iso": "2026-05-11T16:00:00-0300",
+      "estadio": {
+        "estadio_id": 7,
+        "nome_popular": "Beira-Rio"
+      }
+    },
+    {
+      "partida_id": 609,
+      "status": "finalizado",
+      "placar": "FLU 0x0 COR",
+      "placar_mandante": 0,
+      "placar_visitante": 0,
+      "time_mandante": {
+        "time_id": 6,
+        "nome_popular": "Fluminense",
+        "sigla": "FLU",
+        "escudo": null
+      },
+      "time_visitante": {
+        "time_id": 5,
+        "nome_popular": "Corinthians",
+        "sigla": "COR",
+        "escudo": null
+      },
+      "data_realizacao_iso": "2026-05-11T18:00:00-0300",
+      "estadio": {
+        "estadio_id": 6,
+        "nome_popular": "Arena do Grêmio"
+      }
+    }
+  ]
+}

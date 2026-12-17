@@ -1,0 +1,590 @@
+[
+  {
+    "posicao": 1,
+    "pontos": 24,
+    "time": {
+      "time_id": 4,
+      "nome_popular": "São Paulo",
+      "sigla": "SAO",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 7,
+    "empates": 3,
+    "derrotas": 1,
+    "gols_pro": 16,
+    "gols_contra": 8,
+    "saldo_gols": 8,
+    "aproveitamento": 72.7,
+    "variacao_posicao": -1,
+    "ultimos_jogos": [
+      "v",
+      "v",
+      "e",
+      "v",
+      "d"
+    ],
+    "faixa_classificacao": {
+      "nome": "Fase de grupos da Libertadores",
+      "cor": "#1e7d32"
+    }
+  },
+  {
+    "posicao": 2,
+    "pontos": 21,
+    "time": {
+      "time_id": 1,
+      "nome_popular": "Flamengo",
+      "sigla": "FLA",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 5,
+    "empates": 6,
+    "derrotas": 0,
+    "gols_pro": 17,
+    "gols_contra": 8,
+    "saldo_gols": 9,
+    "aproveitamento": 63.6,
+    "variacao_posicao": 0,
+    "ultimos_jogos": [
+      "v",
+      "v",
+      "e",
+      "v",
+      "v"
+    ],
+    "faixa_classificacao": {
+      "nome": "Fase de grupos da Libertadores",
+      "cor": "#1e7d32"
+    }
+  },
+  {
+    "posicao": 3,
+    "pontos": 20,
+    "time": {
+      "time_id": 5,
+      "nome_popular": "Corinthians",
+      "sigla": "COR",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 6,
+    "empates": 2,
+    "derrotas": 3,
+    "gols_pro": 17,
+    "gols_contra": 8,
+    "saldo_gols": 9,
+    "aproveitamento": 60.6,
+    "variacao_posicao": 0,
+    "ultimos_jogos": [
+      "d",
+      "d",
+      "v",
+      "e",
+      "v"
+    ],
+    "faixa_classificacao": {
+      "nome": "Fase de grupos da Libertadores",
+      "cor": "#1e7d32"
+    }
+  },
+  {
+    "posicao": 4,
+    "pontos": 20,
+    "time": {
+      "time_id": 7,
+      "nome_popular": "Grêmio",
+      "sigla": "GRE",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 6,
+    "empates": 2,
+    "derrotas": 3,
+    "gols_pro": 15,
+    "gols_contra": 9,
+    "saldo_gols": 6,
+    "aproveitamento": 60.6,
+    "variacao_posicao": 1,
+    "ultimos_jogos": [
+      "d",
+      "v",
+      "v",
+      "e",
+      "d"
+    ],
+    "faixa_classificacao": {
+      "nome": "Fase de grupos da Libertadores",
+      "cor": "#1e7d32"
+    }
+  },
+  {
+    "posicao": 5,
+    "pontos": 20,
+    "time": {
+      "time_id": 9,
+      "nome_popular": "Atlético-MG",
+      "sigla": "CAM",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 6,
+    "empates": 2,
+    "derrotas": 3,
+    "gols_pro": 15,
+    "gols_contra": 11,
+    "saldo_gols": 4,
+    "aproveitamento": 60.6,
+    "variacao_posicao": 0,
+    "ultimos_jogos": [
+      "v",
+      "v",
+      "e",
+      "v",
+      "v"
+    ],
+    "faixa_classificacao": {
+      "nome": "Qualificatória da Libertadores",
+      "cor": "#66bb6a"
+    }
+  },
+  {
+    "posicao": 6,
+    "pontos": 19,
+    "time": {
+      "time_id": 2,
+      "nome_popular": "Palmeiras",
+      "sigla": "PAL",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 5,
+    "empates": 4,
+    "derrotas": 2,
+    "gols_pro": 14,
+    "gols_contra": 10,
+    "saldo_gols": 4,
+    "aproveitamento": 57.6,
+    "variacao_posicao": 2,
+    "ultimos_jogos": [
+      "v",
+      "v",
+      "e",
+      "v",
+      "d"
+    ],
+    "faixa_classificacao": {
+      "nome": "Qualificatória da Libertadores",
+      "cor": "#66bb6a"
+    }
+  },
+  {
+    "posicao": 7,
+    "pontos": 18,
+    "time": {
+      "time_id": 14,
+      "nome_popular": "Athletico-PR",
+      "sigla": "CAP",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 5,
+    "empates": 3,
+    "derrotas": 3,
+    "gols_pro": 11,
+    "gols_contra": 8,
+    "saldo_gols": 3,
+    "aproveitamento": 54.5,
+    "variacao_posicao": 0,
+    "ultimos_jogos": [
+      "d",
+      "e",
+      "v",
+      "e",
+      "v"
+    ],
+    "faixa_classificacao": {
+      "nome": "Fase de grupos da Sul-Americana",
+      "cor": "#1565c0"
+    }
+  },
+  {
+    "posicao": 8,
+    "pontos": 17,
+    "time": {
+      "time_id": 16,
+      "nome_popular": "Bragantino",
+      "sigla": "RBB",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 5,
+    "empates": 2,
+    "derrotas": 4,
+    "gols_pro": 13,
+    "gols_contra": 12,
+    "saldo_gols": 1,
+    "aproveitamento": 51.5,
+    "variacao_posicao": -1,
+    "ultimos_jogos": [
+      "v",
+      "v",
+      "d",
+      "d",
+      "v"
+    ],
+    "faixa_classificacao": {
+      "nome": "Fase de grupos da Sul-Americana",
+      "cor": "#1565c0"
+    }
+  },
+  {
+    "posicao": 9,
+    "pontos": 16,
+    "time": {
+      "time_id": 12,
+      "nome_popular": "Bahia",
+      "sigla": "BAH",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 4,
+    "empates": 4,
+    "derrotas": 3,
+    "gols_pro": 16,
+    "gols_contra": 11,
+    "saldo_gols": 5,
+    "aproveitamento": 48.5,
+    "variacao_posicao": -2,
+    "ultimos_jogos": [
+      "d",
+      "e",
+      "e",
+      "e",
+      "e"
+    ],
+    "faixa_classificacao": {
+      "nome": "Fase de grupos da Sul-Americana",
+      "cor": "#1565c0"
+    }
+  },
+  {
+    "posicao": 10,
+    "pontos": 16,
+    "time": {
+      "time_id": 6,
+      "nome_popular": "Fluminense",
+      "sigla": "FLU",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 4,
+    "empates": 4,
+    "derrotas": 3,
+    "gols_pro": 13,
+    "gols_contra": 15,
+    "saldo_gols": -2,
+    "aproveitamento": 48.5,
+    "variacao_posicao": 0,
+    "ultimos_jogos": [
+      "e",
+      "v",
+      "e",
+      "v",
+      "d"
+    ],
+    "faixa_classificacao": {
+      "nome": "Fase de grupos da Sul-Americana",
+      "cor": "#1565c0"
+    }
+  },
+  {
+    "posicao": 11,
+    "pontos": 14,
+    "time": {
+      "time_id": 3,
+      "nome_popular": "Botafogo",
+      "sigla": "BOT",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 4,
+    "empates": 2,
+    "derrotas": 5,
+    "gols_pro": 12,
+    "gols_contra": 14,
+    "saldo_gols": -2,
+    "aproveitamento": 42.4,
+    "variacao_posicao": 1,
+    "ultimos_jogos": [
+      "e",
+      "d",
+      "e",
+      "v",
+      "v"
+    ],
+    "faixa_classificacao": {
+      "nome": "Fase de grupos da Sul-Americana",
+      "cor": "#1565c0"
+    }
+  },
+  {
+    "posicao": 12,
+    "pontos": 14,
+    "time": {
+      "time_id": 10,
+      "nome_popular": "Cruzeiro",
+      "sigla": "CRU",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 4,
+    "empates": 2,
+    "derrotas": 5,
+    "gols_pro": 12,
+    "gols_contra": 15,
+    "saldo_gols": -3,
+    "aproveitamento": 42.4,
+    "variacao_posicao": 0,
+    "ultimos_jogos": [
+      "v",
+      "d",
+      "d",
+      "e",
+      "d"
+    ],
+    "faixa_classificacao": {
+      "nome": "Fase de grupos da Sul-Americana",
+      "cor": "#1565c0"
+    }
+  },
+  {
+    "posicao": 13,
+    "pontos": 14,
+    "time": {
+      "time_id": 11,
+      "nome_popular": "Vasco",
+      "sigla": "VAS",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 3,
+    "empates": 5,
+    "derrotas": 3,
+    "gols_pro": 11,
+    "gols_contra": 10,
+    "saldo_gols": 1,
+    "aproveitamento": 42.4,
+    "variacao_posicao": 0,
+    "ultimos_jogos": [
+      "e",
+      "v",
+      "v",
+      "d",
+      "d"
+    ],
+    "faixa_classificacao": null
+  },
+  {
+    "posicao": 14,
+    "pontos": 13,
+    "time": {
+      "time_id": 8,
+      "nome_popular": "Internacional",
+      "sigla": "INT",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 3,
+    "empates": 4,
+    "derrotas": 4,
+    "gols_pro": 11,
+    "gols_contra": 14,
+    "saldo_gols": -3,
+    "aproveitamento": 39.4,
+    "variacao_posicao": 2,
+    "ultimos_jogos": [
+      "d",
+      "v",
+      "v",
+      "e",
+      "e"
+    ],
+    "faixa_classificacao": null
+  },
+  {
+    "posicao": 15,
+    "pontos": 11,
+    "time": {
+      "time_id": 13,
+      "nome_popular": "Fortaleza",
+      "sigla": "FOR",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 3,
+    "empates": 2,
+    "derrotas": 6,
+    "gols_pro": 12,
+    "gols_contra": 16,
+    "saldo_gols": -4,
+    "aproveitamento": 33.3,
+    "variacao_posicao": 0,
+    "ultimos_jogos": [
+      "v",
+      "d",
+      "d",
+      "d",
+      "v"
+    ],
+    "faixa_classificacao": null
+  },
+  {
+    "posicao": 16,
+    "pontos": 11,
+    "time": {
+      "time_id": 17,
+      "nome_popular": "Vitória",
+      "sigla": "VIT",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 2,
+    "empates": 5,
+    "derrotas": 4,
+    "gols_pro": 8,
+    "gols_contra": 13,
+    "saldo_gols": -5,
+    "aproveitamento": 33.3,
+    "variacao_posicao": 1,
+    "ultimos_jogos": [
+      "e",
+      "d",
+      "d",
+      "e",
+      "d"
+    ],
+    "faixa_classificacao": null
+  },
+  {
+    "posicao": 17,
+    "pontos": 8,
+    "time": {
+      "time_id": 19,
+      "nome_popular": "Sport",
+      "sigla": "SPT",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 1,
+    "empates": 5,
+    "derrotas": 5,
+    "gols_pro": 7,
+    "gols_contra": 13,
+    "saldo_gols": -6,
+    "aproveitamento": 24.2,
+    "variacao_posicao": -1,
+    "ultimos_jogos": [
+      "d",
+      "d",
+      "d",
+      "d",
+      "v"
+    ],
+    "faixa_classificacao": {
+      "nome": "Rebaixamento",
+      "cor": "#c62828"
+    }
+  },
+  {
+    "posicao": 18,
+    "pontos": 7,
+    "time": {
+      "time_id": 18,
+      "nome_popular": "Juventude",
+      "sigla": "JUV",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 1,
+    "empates": 4,
+    "derrotas": 6,
+    "gols_pro": 10,
+    "gols_contra": 16,
+    "saldo_gols": -6,
+    "aproveitamento": 21.2,
+    "variacao_posicao": 0,
+    "ultimos_jogos": [
+      "d",
+      "d",
+      "e",
+      "d",
+      "v"
+    ],
+    "faixa_classificacao": {
+      "nome": "Rebaixamento",
+      "cor": "#c62828"
+    }
+  },
+  {
+    "posicao": 19,
+    "pontos": 7,
+    "time": {
+      "time_id": 20,
+      "nome_popular": "Ceará",
+      "sigla": "CEA",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 1,
+    "empates": 4,
+    "derrotas": 6,
+    "gols_pro": 13,
+    "gols_contra": 22,
+    "saldo_gols": -9,
+    "aproveitamento": 21.2,
+    "variacao_posicao": 0,
+    "ultimos_jogos": [
+      "v",
+      "d",
+      "e",
+      "d",
+      "d"
+    ],
+    "faixa_classificacao": {
+      "nome": "Rebaixamento",
+      "cor": "#c62828"
+    }
+  },
+  {
+    "posicao": 20,
+    "pontos": 5,
+    "time": {
+      "time_id": 15,
+      "nome_popular": "Santos",
+      "sigla": "SAN",
+      "escudo": null
+    },
+    "jogos": 11,
+    "vitorias": 0,
+    "empates": 5,
+    "derrotas": 6,
+    "gols_pro": 7,
+    "gols_contra": 17,
+    "saldo_gols": -10,
+    "aproveitamento": 15.2,
+    "variacao_posicao": 0,
+    "ultimos_jogos": [
+      "d",
+      "d",
+      "e",
+      "e",
+      "d"
+    ],
+    "faixa_classificacao": {
+      "nome": "Rebaixamento",
+      "cor": "#c62828"
+    }
+  }
+]

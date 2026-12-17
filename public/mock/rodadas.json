@@ -1,0 +1,268 @@
+[
+  {
+    "nome": "1ª Rodada",
+    "slug": "rodada-1",
+    "rodada": 1,
+    "status": "encerrada",
+    "_link": "/v1/campeonatos/10/rodadas/1"
+  },
+  {
+    "nome": "2ª Rodada",
+    "slug": "rodada-2",
+    "rodada": 2,
+    "status": "encerrada",
+    "_link": "/v1/campeonatos/10/rodadas/2"
+  },
+  {
+    "nome": "3ª Rodada",
+    "slug": "rodada-3",
+    "rodada": 3,
+    "status": "encerrada",
+    "_link": "/v1/campeonatos/10/rodadas/3"
+  },
+  {
+    "nome": "4ª Rodada",
+    "slug": "rodada-4",
+    "rodada": 4,
+    "status": "encerrada",
+    "_link": "/v1/campeonatos/10/rodadas/4"
+  },
+  {
+    "nome": "5ª Rodada",
+    "slug": "rodada-5",
+    "rodada": 5,
+    "status": "encerrada",
+    "_link": "/v1/campeonatos/10/rodadas/5"
+  },
+  {
+    "nome": "6ª Rodada",
+    "slug": "rodada-6",
+    "rodada": 6,
+    "status": "encerrada",
+    "_link": "/v1/campeonatos/10/rodadas/6"
+  },
+  {
+    "nome": "7ª Rodada",
+    "slug": "rodada-7",
+    "rodada": 7,
+    "status": "encerrada",
+    "_link": "/v1/campeonatos/10/rodadas/7"
+  },
+  {
+    "nome": "8ª Rodada",
+    "slug": "rodada-8",
+    "rodada": 8,
+    "status": "encerrada",
+    "_link": "/v1/campeonatos/10/rodadas/8"
+  },
+  {
+    "nome": "9ª Rodada",
+    "slug": "rodada-9",
+    "rodada": 9,
+    "status": "encerrada",
+    "_link": "/v1/campeonatos/10/rodadas/9"
+  },
+  {
+    "nome": "10ª Rodada",
+    "slug": "rodada-10",
+    "rodada": 10,
+    "status": "encerrada",
+    "_link": "/v1/campeonatos/10/rodadas/10"
+  },
+  {
+    "nome": "11ª Rodada",
+    "slug": "rodada-11",
+    "rodada": 11,
+    "status": "encerrada",
+    "_link": "/v1/campeonatos/10/rodadas/11"
+  },
+  {
+    "nome": "12ª Rodada",
+    "slug": "rodada-12",
+    "rodada": 12,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/12"
+  },
+  {
+    "nome": "13ª Rodada",
+    "slug": "rodada-13",
+    "rodada": 13,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/13"
+  },
+  {
+    "nome": "14ª Rodada",
+    "slug": "rodada-14",
+    "rodada": 14,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/14"
+  },
+  {
+    "nome": "15ª Rodada",
+    "slug": "rodada-15",
+    "rodada": 15,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/15"
+  },
+  {
+    "nome": "16ª Rodada",
+    "slug": "rodada-16",
+    "rodada": 16,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/16"
+  },
+  {
+    "nome": "17ª Rodada",
+    "slug": "rodada-17",
+    "rodada": 17,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/17"
+  },
+  {
+    "nome": "18ª Rodada",
+    "slug": "rodada-18",
+    "rodada": 18,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/18"
+  },
+  {
+    "nome": "19ª Rodada",
+    "slug": "rodada-19",
+    "rodada": 19,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/19"
+  },
+  {
+    "nome": "20ª Rodada",
+    "slug": "rodada-20",
+    "rodada": 20,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/20"
+  },
+  {
+    "nome": "21ª Rodada",
+    "slug": "rodada-21",
+    "rodada": 21,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/21"
+  },
+  {
+    "nome": "22ª Rodada",
+    "slug": "rodada-22",
+    "rodada": 22,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/22"
+  },
+  {
+    "nome": "23ª Rodada",
+    "slug": "rodada-23",
+    "rodada": 23,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/23"
+  },
+  {
+    "nome": "24ª Rodada",
+    "slug": "rodada-24",
+    "rodada": 24,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/24"
+  },
+  {
+    "nome": "25ª Rodada",
+    "slug": "rodada-25",
+    "rodada": 25,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/25"
+  },
+  {
+    "nome": "26ª Rodada",
+    "slug": "rodada-26",
+    "rodada": 26,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/26"
+  },
+  {
+    "nome": "27ª Rodada",
+    "slug": "rodada-27",
+    "rodada": 27,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/27"
+  },
+  {
+    "nome": "28ª Rodada",
+    "slug": "rodada-28",
+    "rodada": 28,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/28"
+  },
+  {
+    "nome": "29ª Rodada",
+    "slug": "rodada-29",
+    "rodada": 29,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/29"
+  },
+  {
+    "nome": "30ª Rodada",
+    "slug": "rodada-30",
+    "rodada": 30,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/30"
+  },
+  {
+    "nome": "31ª Rodada",
+    "slug": "rodada-31",
+    "rodada": 31,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/31"
+  },
+  {
+    "nome": "32ª Rodada",
+    "slug": "rodada-32",
+    "rodada": 32,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/32"
+  },
+  {
+    "nome": "33ª Rodada",
+    "slug": "rodada-33",
+    "rodada": 33,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/33"
+  },
+  {
+    "nome": "34ª Rodada",
+    "slug": "rodada-34",
+    "rodada": 34,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/34"
+  },
+  {
+    "nome": "35ª Rodada",
+    "slug": "rodada-35",
+    "rodada": 35,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/35"
+  },
+  {
+    "nome": "36ª Rodada",
+    "slug": "rodada-36",
+    "rodada": 36,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/36"
+  },
+  {
+    "nome": "37ª Rodada",
+    "slug": "rodada-37",
+    "rodada": 37,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/37"
+  },
+  {
+    "nome": "38ª Rodada",
+    "slug": "rodada-38",
+    "rodada": 38,
+    "status": "agendada",
+    "_link": "/v1/campeonatos/10/rodadas/38"
+  }
+]
