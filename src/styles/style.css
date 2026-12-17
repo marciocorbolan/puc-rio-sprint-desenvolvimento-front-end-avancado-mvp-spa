@@ -1,0 +1,474 @@
+/* Paleta herdada do projeto base (bege #e8c4a0 e marrom #4a3728) */
+:root {
+    --cor-bege: #e8c4a0;
+    --cor-bege-claro: #f5f2eb;
+    --cor-marrom: #4a3728;
+    --cor-marrom-escuro: #2c2118;
+    --cor-vitoria: #1e7d32;
+    --cor-empate: #8a8a8a;
+    --cor-derrota: #c62828;
+}
+
+body {
+    background-color: var(--cor-bege-claro);
+    color: #2b2b2b;
+}
+
+a {
+    color: var(--cor-marrom);
+}
+
+.text-marrom {
+    color: var(--cor-marrom);
+}
+
+.bg-marrom {
+    background-color: var(--cor-marrom) !important;
+}
+
+/* Botões --------------------------------------------------------------------------- */
+
+.btn-marrom {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--cor-marrom);
+    --bs-btn-border-color: var(--cor-marrom);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--cor-marrom-escuro);
+    --bs-btn-hover-border-color: var(--cor-marrom-escuro);
+    --bs-btn-active-bg: var(--cor-marrom-escuro);
+    --bs-btn-active-color: #fff;
+    --bs-btn-disabled-bg: var(--cor-marrom);
+    --bs-btn-disabled-border-color: var(--cor-marrom);
+    --bs-btn-disabled-color: #fff;
+}
+
+.btn-outline-marrom {
+    --bs-btn-color: var(--cor-marrom);
+    --bs-btn-border-color: var(--cor-marrom);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--cor-marrom);
+    --bs-btn-hover-border-color: var(--cor-marrom);
+    --bs-btn-active-bg: var(--cor-marrom-escuro);
+    --bs-btn-active-color: #fff;
+}
+
+.btn-bege {
+    --bs-btn-color: var(--cor-marrom);
+    --bs-btn-bg: var(--cor-bege);
+    --bs-btn-border-color: var(--cor-bege);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--cor-marrom);
+    --bs-btn-hover-border-color: var(--cor-marrom);
+    font-weight: 600;
+}
+
+/* Cabeçalho, faixa do modo simulado e rodapé ---------------------------------------- */
+
+.navbar-marrom {
+    background-color: var(--cor-marrom);
+}
+
+.navbar-marrom .nav-link.active {
+    color: var(--cor-bege) !important;
+    font-weight: 600;
+}
+
+.faixa-modo-simulado {
+    background-color: #fff3cd;
+    color: #664d03;
+}
+
+.rodape {
+    background-color: var(--cor-marrom);
+    color: var(--cor-bege);
+}
+
+/* Início ----------------------------------------------------------------------------- */
+
+.hero {
+    position: relative;
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    background: url('/img/topo_bg.png') center / cover no-repeat;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(44, 33, 24, 0.35), rgba(44, 33, 24, 0.8));
+}
+
+.hero-conteudo {
+    position: relative;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.card-recurso {
+    border: 1px solid rgba(74, 55, 40, 0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-recurso:hover,
+.card-recurso:focus-visible {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(74, 55, 40, 0.15);
+}
+
+.recurso-icone {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Cartões e formulários -------------------------------------------------------------- */
+
+.card {
+    border-color: rgba(74, 55, 40, 0.12);
+    animation: surgir 0.25s ease;
+}
+
+.card-formulario {
+    box-shadow: 0 0.5rem 1.5rem rgba(74, 55, 40, 0.1);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--cor-bege);
+    box-shadow: 0 0 0 0.25rem rgba(232, 196, 160, 0.5);
+}
+
+.titulo-pagina h1 {
+    color: var(--cor-marrom);
+    font-weight: 700;
+}
+
+.logo-campeonato {
+    height: 56px;
+}
+
+/* Carregamento, alertas e mensagens -------------------------------------------------- */
+
+.carregando {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 3rem 1rem;
+}
+
+.carregando-compacto {
+    flex-direction: row;
+    padding: 1rem;
+}
+
+.carregando-texto {
+    color: var(--cor-marrom);
+}
+
+.alerta-feedback {
+    animation: surgir 0.25s ease;
+}
+
+.alerta-icone {
+    font-weight: 700;
+}
+
+.mensagem-vazia {
+    padding: 2.5rem 1rem;
+    color: var(--cor-marrom);
+}
+
+.mensagem-vazia-icone {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Tooltip ---------------------------------------------------------------------------- */
+
+.tooltip-envoltorio {
+    position: relative;
+    display: inline-block;
+}
+
+.tooltip-balao {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1080;
+    padding: 0.3rem 0.6rem;
+    border-radius: 0.375rem;
+    background-color: var(--cor-marrom-escuro);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 400;
+    white-space: nowrap;
+    pointer-events: none;
+    animation: surgir 0.15s ease;
+}
+
+.tooltip-cima {
+    bottom: calc(100% + 6px);
+}
+
+.tooltip-baixo {
+    top: calc(100% + 6px);
+}
+
+/* Modal ------------------------------------------------------------------------------ */
+
+body.modal-aberto {
+    overflow: hidden;
+}
+
+.modal-fundo {
+    position: fixed;
+    inset: 0;
+    z-index: 1060;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.55);
+    animation: surgir 0.15s ease;
+}
+
+.modal-caixa {
+    width: 100%;
+    max-width: 440px;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    background-color: #fff;
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.3);
+}
+
+/* Tabela de classificação ------------------------------------------------------------ */
+
+.tabela-classificacao th {
+    font-size: 0.8rem;
+    color: var(--cor-marrom);
+    white-space: nowrap;
+}
+
+.tabela-classificacao td {
+    font-size: 0.875rem;
+    padding: 0.55rem 0.4rem;
+}
+
+.linha-classificacao {
+    cursor: pointer;
+}
+
+.linha-classificacao:focus-visible {
+    outline: 2px solid var(--cor-bege);
+    outline-offset: -2px;
+}
+
+.posicao-celula {
+    position: relative;
+    padding-left: 0.9rem !important;
+    white-space: nowrap;
+}
+
+.barra-faixa {
+    position: absolute;
+    left: 0;
+    top: 15%;
+    bottom: 15%;
+    width: 4px;
+    border-radius: 2px;
+}
+
+.variacao {
+    margin-left: 0.25rem;
+    font-size: 0.65rem;
+}
+
+.variacao-sobe {
+    color: var(--cor-vitoria);
+}
+
+.variacao-desce {
+    color: var(--cor-derrota);
+}
+
+.legenda-cor {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+}
+
+.busca-tabela {
+    min-width: 220px;
+}
+
+/* Escudos, partidas e resultados ----------------------------------------------------- */
+
+.escudo-time {
+    object-fit: contain;
+}
+
+.escudo-sigla {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: var(--cor-bege);
+    color: var(--cor-marrom);
+    font-weight: 700;
+}
+
+.card-partida {
+    background-color: #fbfaf6;
+    transition: box-shadow 0.2s ease;
+}
+
+.card-partida:hover {
+    box-shadow: 0 0.5rem 1rem rgba(74, 55, 40, 0.12);
+}
+
+.partida-confronto {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.partida-time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+    text-align: center;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.time-destacado {
+    color: var(--cor-marrom);
+    text-decoration: underline;
+}
+
+.partida-placar {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--cor-marrom);
+    white-space: nowrap;
+}
+
+.ultimos-jogos {
+    display: inline-flex;
+    gap: 0.25rem;
+}
+
+.resultado-pilula {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    background-color: var(--cor-empate);
+}
+
+.resultado-vitoria {
+    background-color: var(--cor-vitoria);
+}
+
+.resultado-derrota {
+    background-color: var(--cor-derrota);
+}
+
+/* Rodada ----------------------------------------------------------------------------- */
+
+.navegacao-rodadas .form-select {
+    width: auto;
+}
+
+.busca-rodada {
+    min-width: 220px;
+}
+
+/* Time ------------------------------------------------------------------------------- */
+
+.estatistica {
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    background-color: var(--cor-bege-claro);
+}
+
+.estatistica-rotulo {
+    display: block;
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+
+.estatistica-valor {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--cor-marrom);
+}
+
+.progress {
+    height: 1.25rem;
+}
+
+/* 404 -------------------------------------------------------------------------------- */
+
+.codigo-404 {
+    font-size: 5rem;
+    font-weight: 800;
+    color: var(--cor-marrom);
+}
+
+/* Animações e ajustes para telas pequenas -------------------------------------------- */
+
+@keyframes surgir {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero {
+        min-height: 320px;
+    }
+
+    .busca-tabela,
+    .busca-rodada {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .navegacao-rodadas {
+        width: 100%;
+    }
+
+    .navegacao-rodadas .form-select {
+        flex-grow: 1;
+    }
+
+    .partida-placar {
+        font-size: 1.1rem;
+    }
+}
